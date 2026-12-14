@@ -10,3 +10,22 @@
 
 .photo-stage{isolation:isolate;background:#e8e7e0}.photo-stage .product-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}.iphone-photo{object-position:center 46%;transform:scale(1.08)}.product-inset{position:absolute;right:15px;bottom:17px;width:76px;height:104px;object-fit:cover;object-position:center;border:4px solid #f7f6f2;box-shadow:0 5px 16px #15151545;z-index:1}.photo-stage .card-number,.photo-stage .card-arrow{z-index:2}.photo-stage .visual-caption{z-index:2;background:#f7f6f2e8;padding:8px 10px;bottom:15px;left:15px;color:#353630;font-size:7px;line-height:1.7;letter-spacing:.12em}.airpods-photo{object-position:center 51%;transform:scale(1.03)}.airpods-stage .visual-caption{background:#1e201fe8;color:#f7f6f2}.charger-photo{object-position:center 52%;transform:scale(1.02)}@media(max-width:650px){.product-inset{width:72px;height:96px;right:14px;bottom:15px}.photo-stage .visual-caption{bottom:14px;left:14px}}
 
+
+
+/* Inventario individual */
+.inventory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.inventory-card{background:#f7f6f2;min-width:0}
+.inventory-visual{height:310px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#f9f8f3,#deddd5 75%)}
+.inventory-visual-2{background:radial-gradient(circle at 50% 42%,#e6e5df,#c8c7c0 75%)}
+.inventory-number{position:absolute;top:17px;left:18px;font-family:var(--serif);font-size:13px;color:#777871}
+.inventory-placeholder{width:145px;height:245px;border:1px solid #aaa9a1;border-radius:29px;display:grid;place-items:center;background:linear-gradient(145deg,#e8b8c4,#d88fa3 50%,#f0cbd3);box-shadow:14px 22px 30px #5553;color:#7b5360;font-family:var(--serif);font-size:22px;transform:rotate(-8deg)}
+.inventory-visual-2 .inventory-placeholder{background:linear-gradient(145deg,#56595d,#17191d 65%,#73767a);color:#e8e8e5}
+.inventory-status{position:absolute;right:16px;top:16px;background:#f7f6f2;padding:7px 10px;font-size:8px;letter-spacing:.08em;text-transform:uppercase}
+.inventory-details{padding:21px 22px 24px}
+.inventory-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.inventory-heading h3{margin:0;font-size:18px;font-weight:500}
+.inventory-heading strong{font-size:15px;font-weight:500;white-space:nowrap}
+.inventory-specs,.inventory-battery{font-size:10px;color:#777873;line-height:1.7;margin:9px 0 0}
+.inventory-battery{color:#353630}
+.inventory-contact{margin-top:19px;width:100%;justify-content:space-between}
+@media(max-width:650px){.inventory-grid{grid-template-columns:1fr;gap:17px}.inventory-visual{height:300px}.inventory-details{padding:19px 17px 21px}}
